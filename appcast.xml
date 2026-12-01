@@ -3,6 +3,32 @@
     <channel>
         <title>Pulsar</title>
         <item>
+            <title>0.48.7</title>
+            <pubDate>Tue, 01 Dec 2026 11:43:37 -0600</pubDate>
+            <link>https://github.com/asklialab/pulsar-releases/releases</link>
+            <sparkle:version>87</sparkle:version>
+            <sparkle:shortVersionString>0.48.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Arreglos
+
+- _Integraciones_ · Pulsar reconoce el **chat local de ChatGPT** cuando usa el nuevo auxiliar de la app. Puedes usar el permiso de ChatGPT que ya tenías, hasta el nivel **Operar** en esta conexión.
+- _Integraciones_ · La extensión de **Claude Desktop** se empaqueta con archivos que el instalador de Anthropic puede extraer.
+
+---
+
+## Fixes
+
+- _Integrations_ · Pulsar recognizes **local ChatGPT chats** that use the app’s new helper. Your existing ChatGPT permission applies, up to the **Operate** level on this connection.
+- _Integrations_ · The **Claude Desktop** extension now uses a package layout that Anthropic’s unpacker can extract.
+]]></description>
+            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.7/Pulsar-0.48.7.dmg" length="43677713" type="application/octet-stream" sparkle:edSignature="Uq+EVSHBTj5A9d7bN8No5VRWAkTyq5i+DI2keAiXAV3ixCJQdcswtkiI6pPynLXMQCyBnV+/93hl/1HqHEAACQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.7/Pulsar87-86.delta" sparkle:deltaFrom="86" length="4480018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="N1FrvRxV+LzZDn3PUyeIRWd581bOo7//FM4eMx0RX6BYL2qQAarMQY6SRlHkjUONedNELACAO3VW5HU1skniAw=="/>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.7/Pulsar87-85.delta" sparkle:deltaFrom="85" length="5897302" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jzVp+Eqz8/Yc5z+kTrC7BZUXNmRZxsCnRmTJrGp1srw8Ycwnju9/v5HwQjkv5pEf6OuDU56xJhFI4PQlhYhUAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.48.6</title>
             <pubDate>Fri, 27 Nov 2026 10:45:02 -0600</pubDate>
             <link>https://github.com/asklialab/pulsar-releases/releases</link>
@@ -70,32 +96,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.5/Pulsar85-84.delta" sparkle:deltaFrom="84" length="6249062" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vrzMkeadLncOhCGs7Rm4ZVnU97V1c0vFHiJF0VlkU2B15sHIu/WSF48oVi/p9OjUrhNhm7hQ2BJXBCnziZsYDA=="/>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.5/Pulsar85-83.delta" sparkle:deltaFrom="83" length="6406666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xYOl3+7QXwobxjvZeU+s1LR/NHwk5w3KXLr7DFpLqTirwnhiirQepkth9/4QSucRt/H+ETEpqiuL4V3hYfN7DA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.48.4</title>
-            <pubDate>Thu, 26 Nov 2026 01:41:46 -0600</pubDate>
-            <link>https://github.com/asklialab/pulsar-releases/releases</link>
-            <sparkle:version>84</sparkle:version>
-            <sparkle:shortVersionString>0.48.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Arreglos
-
-- _Agentes_ · Las **aprobaciones de Codex** en paneles pequeños ya no se pueden aceptar a ciegas: si Pulsar no ve la orden entera (Codex la pliega o la lista no cabe), solo se aceptan en la Mac, y se pueden rechazar desde el iPhone aunque no se vea el «No». También se reconocen con la lista desplazada.
-- _Agentes_ · Pulsar ya reconoce el diálogo de **confianza de carpeta** de Codex 0.169: los mensajes entre agentes esperan en vez de escribirse encima, y se puede responder desde el iPhone cuando cabe entero en el panel.
-
----
-
-## Fixes
-
-- _Agents_ · **Codex approvals** in small panes can no longer be accepted blind: if Pulsar can’t see the whole command (Codex folds it or the list doesn’t fit), they can only be accepted on the Mac, and you can still decline them from iPhone even when “No” isn’t visible. They’re also recognized when the list is scrolled.
-- _Agents_ · Pulsar now recognizes Codex 0.169’s **folder trust** dialog: messages between agents wait instead of being typed over it, and you can answer it from iPhone when it fits in the pane.
-]]></description>
-            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.4/Pulsar-0.48.4.dmg" length="44067595" type="application/octet-stream" sparkle:edSignature="pEYERvZn+V7OIXbK6+IbbcywICYW/hEJgErpF2KnbEp4Gzcxxlk4dKhhGWOEIW8mB7vxuTk6TeTEqCWR6H2hCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.4/Pulsar84-83.delta" sparkle:deltaFrom="83" length="4779230" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jFDwHcvzfGiul2lk8TiCmTMZi4J8A5CsqQWf2UQr/VQwex91UZEfsHprNUqY1rMn70PyxAeHHC+dp+Zj6Kp7BQ=="/>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.4/Pulsar84-82.delta" sparkle:deltaFrom="82" length="5937638" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BdIAFVXGbGXfZqk23LIpS+TjcvITEwPkZKpkeHh/9p3ScmaasPaTpE/oiQCrk8Ijr1gtuoRx4PbTyVLwM+czBg=="/>
             </sparkle:deltas>
         </item>
         <item>
