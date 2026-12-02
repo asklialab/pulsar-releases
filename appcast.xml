@@ -3,6 +3,64 @@
     <channel>
         <title>Pulsar</title>
         <item>
+            <title>0.49.0</title>
+            <pubDate>Tue, 01 Dec 2026 21:17:48 -0600</pubDate>
+            <link>https://github.com/asklialab/pulsar-releases/releases</link>
+            <sparkle:version>88</sparkle:version>
+            <sparkle:shortVersionString>0.49.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Lo más destacado
+
+- **Agentes que trabajan en la nube.** En la barra de lanzar, elige **Nube** en vez de **Mac** y el agente trabaja en la nube de su proveedor con tu cuenta, sin ocupar tu Mac. Funciona con **Claude** y **Antigravity** en carpetas que están en GitHub. El panel de Claude te enseña cómo avanza y te deja responder sus preguntas; con **Traer cambios** ves lo que hizo sin tocar tu carpeta. Antes de subir código, Pulsar te pide confirmarlo con Touch ID. Decide qué carpetas pueden usarla en Ajustes › Nube.
+
+## Nuevo
+
+- _Chat del equipo_ · Puedes **denunciar** un mensaje, una página, un documento o un prompt que te envíe otra persona con «Denunciar…» en su menú. Lo denunciado se pliega en tu chat.
+
+## Mejoras
+
+- _Permisos_ · Pasar a **Sin permisos** en Ajustes › Agentes o Ajustes › iPhone pide Touch ID o tu contraseña. Un perfil que pida más permisos que el modo elegido no arranca y te avisa.
+
+## Arreglos
+
+- _Seguridad_ · **Arreglos de seguridad** en cómo Pulsar trata el contenido que recibes y las sesiones de agente que reanuda. Conviene actualizar.
+- _Paneles_ · Al **ampliar o volver un panel** ya no sale un destello blanco después de que Pulsar pase de día a noche, o al revés, con la app abierta.
+- _Navegador_ · Los paneles de **navegación privada** ya no guardan su dirección ni su título, así que no reaparecen al abrir Pulsar. Los que quedaban de versiones anteriores se limpian al arrancar.
+- _Navegador_ · Una página con medidas fuera de lo normal ya no puede cerrar Pulsar al capturarla o al leer sus comentarios.
+- _Visor_ · Elegir entre **páginas HTML** se hace siempre en el navegador, también con las que te han enviado. Si un agente pregunta dos veces seguidas desde el mismo panel, te llega una sola pregunta.
+- _Navegador_ · `pulsar browser upload`, `save-state` y `load-state` entienden las rutas relativas a la carpeta del agente.
+
+---
+
+## Highlights
+
+- **Agents that work in the cloud.** In the launch bar, pick **Cloud** instead of **Mac** and the agent works in its provider’s cloud with your account, without using your Mac. It works with **Claude** and **Antigravity** in folders that are on GitHub. Claude’s pane shows its progress and lets you answer its questions; **Get changes** shows what it did without touching your folder. Before any code is uploaded, Pulsar asks you to confirm with Touch ID. Choose which folders can use it in Settings › Cloud.
+
+## New
+
+- _Team chat_ · You can **report** a message, page, document or prompt someone sends you with “Report…” in its menu. What you report is folded away in your chat.
+
+## Improvements
+
+- _Permissions_ · Switching to **Skip permissions** in Settings › Agents or Settings › iPhone asks for Touch ID or your password. A profile that asks for more than the chosen mode won’t start, and tells you why.
+
+## Fixes
+
+- _Security_ · **Security fixes** in how Pulsar handles content you receive and the agent sessions it resumes. We recommend updating.
+- _Panes_ · **Maximizing or restoring a pane** no longer flashes white after Pulsar switches between day and night while the app is open.
+- _Browser_ · **Private browsing** panes no longer save their address or title, so they don’t come back when you open Pulsar. Any left from earlier versions are cleared at launch.
+- _Browser_ · A page with unusual sizes can no longer quit Pulsar when it’s captured or its comments are read.
+- _Viewer_ · Choosing between **HTML pages** always happens in the browser, including pages someone sent you. If an agent asks twice in a row from the same pane, you get a single question.
+- _Browser_ · `pulsar browser upload`, `save-state` and `load-state` understand paths relative to the agent’s folder.
+]]></description>
+            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.49.0/Pulsar-0.49.0.dmg" length="45329173" type="application/octet-stream" sparkle:edSignature="KPPua0wDPF1EYr7Nzgoof8ULI6zfes9v2EqIhKvX56UTX+ms5bvOmtAFxC0rItiLXoqzy5rCgKPH5t70i9ngDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.49.0/Pulsar88-87.delta" sparkle:deltaFrom="87" length="8835610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4IUR+7875/nr3bgMXJcr+LhRBF32czix6YGC0moLBGGwImLKpc9R1hM3MdYix6XlAQ+IzaDSinavQM+32EOJBQ=="/>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.49.0/Pulsar88-86.delta" sparkle:deltaFrom="86" length="9136986" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BSKkyVN0m41faMrcW3a1EHjtg4nQG2jQX/LCh8suP9Y5EkBwnGNu5yZWoBvJ2CPlxt5rrZVXdAxOS4FCutyUCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.48.7</title>
             <pubDate>Tue, 01 Dec 2026 11:43:37 -0600</pubDate>
             <link>https://github.com/asklialab/pulsar-releases/releases</link>
@@ -60,42 +118,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.6/Pulsar86-85.delta" sparkle:deltaFrom="85" length="5338066" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0/17FPRIuc9km/e9zICSRWMsef6ImQoA+uHApkRK4EfXsYrML5YnLxnlfwdJ2ns9mo4dRcsr/2sJCpZ9abyCBg=="/>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.6/Pulsar86-84.delta" sparkle:deltaFrom="84" length="6758618" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Bp05xRzeyQF7UNp4QI0pqg+cA876fBpIbemLTN/6VhH/dH5Ox8chEhiqX1jdeUppIq8cyMM30ILeNOn0zx1+DQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.48.5</title>
-            <pubDate>Fri, 27 Nov 2026 03:25:58 -0600</pubDate>
-            <link>https://github.com/asklialab/pulsar-releases/releases</link>
-            <sparkle:version>85</sparkle:version>
-            <sparkle:shortVersionString>0.48.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Mejoras
-
-- _Rendimiento_ · La hoja **«Limpiar»** enseña las compilaciones al momento en vez de esperar a buscar en todos los worktrees, y la búsqueda es varias veces más rápida. Al borrar, lo elegido desaparece enseguida, Ajustes y el medidor dicen «Borrando…» y al acabar un aviso cuenta lo liberado y lo que se quedó en uso.
-- _Visor_ · Al **elegir entre vídeos**, el vídeo se queda casi todo el panel: la lista de opciones mide lo que ocupan sus filas, y «Comparar a la vez» reparte las celdas para que se vean lo más grandes posible.
-
-## Arreglos
-
-- _Rendimiento_ · La **limpieza de compilaciones** encuentra también los `.build` que deja el índice de Swift (SourceKit-LSP), que antes se quedaban para siempre; ya no ofrece carpetas que nunca se pueden borrar porque llevan un worktree dentro, y quita las carpetas vacías que quedaban en las cachés.
-- _Agentes_ · `pulsar lock` deja de esperar en cuanto se cierra la terminal que pidió el turno, y el nombre de otro panel ya no puede enviar códigos de control a tu terminal.
-
----
-
-## Improvements
-
-- _Performance_ · The **Clean up** sheet shows builds right away instead of waiting to search every worktree, and the search is several times faster. When deleting, what you chose disappears at once, Settings and the meter say “Deleting…”, and a notice at the end tells you what was freed and what stayed in use.
-- _Viewer_ · When **choosing between videos**, the video gets most of the pane: the list of options takes only the room its rows need, and “Compare side by side” lays out the cells so they’re as large as possible.
-
-## Fixes
-
-- _Performance_ · **Build cleanup** now also finds the `.build` folders left by Swift’s index (SourceKit-LSP), which used to stay forever; it no longer offers folders that can never be deleted because they contain a worktree, and it removes the empty folders left behind in the caches.
-- _Agents_ · `pulsar lock` stops waiting as soon as the terminal that asked for a turn closes, and another pane’s name can no longer send control codes to your terminal.
-]]></description>
-            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.5/Pulsar-0.48.5.dmg" length="44308198" type="application/octet-stream" sparkle:edSignature="Bd1kq18MVOR36+/UVbT3uBsryoK/B0558C76sSZg9ytMiEgmeqyT5uZRhXZxv8rQacB3n4IWhN3y5Fk6AhRfAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.5/Pulsar85-84.delta" sparkle:deltaFrom="84" length="6249062" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vrzMkeadLncOhCGs7Rm4ZVnU97V1c0vFHiJF0VlkU2B15sHIu/WSF48oVi/p9OjUrhNhm7hQ2BJXBCnziZsYDA=="/>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.48.5/Pulsar85-83.delta" sparkle:deltaFrom="83" length="6406666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xYOl3+7QXwobxjvZeU+s1LR/NHwk5w3KXLr7DFpLqTirwnhiirQepkth9/4QSucRt/H+ETEpqiuL4V3hYfN7DA=="/>
             </sparkle:deltas>
         </item>
         <item>
