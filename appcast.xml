@@ -3,6 +3,30 @@
     <channel>
         <title>Pulsar</title>
         <item>
+            <title>0.50.2</title>
+            <pubDate>Wed, 09 Dec 2026 09:54:49 -0600</pubDate>
+            <link>https://github.com/asklialab/pulsar-releases/releases</link>
+            <sparkle:version>92</sparkle:version>
+            <sparkle:shortVersionString>0.50.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Arreglos
+
+- _Agentes_ · Las **preguntas de Claude que contestas pasada una hora** ya se responden desde el iPhone, la barra de respuesta y el orquestador, también las largas y en paneles estrechos.
+
+---
+
+## Fixes
+
+- _Agents_ · **Claude questions you answer more than an hour later** can now be answered from the iPhone, the answer bar and the orchestrator, including long ones and in narrow panes.
+]]></description>
+            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.2/Pulsar-0.50.2.dmg" length="47218337" type="application/octet-stream" sparkle:edSignature="sxppMvoJvXvRe06diXAkahGQOp/mMTW5HaRzuDqU81clODWMPAW4HgW4exVXXwaendrWVfNpu9jEcOtdYby0Dg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.2/Pulsar92-91.delta" sparkle:deltaFrom="91" length="2850982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+SlRI0dzBBv6dxYaIRiH2S+3RuFkNLJxvZcyy6UfvHkTkRl7RzEnOZijnsXC7G184P0eay/ocMmLdpPW14fgCA=="/>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.2/Pulsar92-90.delta" sparkle:deltaFrom="90" length="3755878" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9hdsOcBflGNsx+fq3HGVdTP9mz4EiNko52roF+ZpFCsCv+CohyXkhuQGbfnQoRX1mIZSwfUQF/dw+yE1ww4QDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.50.1</title>
             <pubDate>Tue, 08 Dec 2026 10:03:16 -0600</pubDate>
             <link>https://github.com/asklialab/pulsar-releases/releases</link>
@@ -76,32 +100,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.0/Pulsar90-89.delta" sparkle:deltaFrom="89" length="8535370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uMKuKLdcQ6fuUnbdbGiH1M7+xSOgFX3vs2xJmRrAPDNZkF58JJbk2CxmQllp3uCREz7VLVSinZq87aV6M0EcDA=="/>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.0/Pulsar90-88.delta" sparkle:deltaFrom="88" length="8701038" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="g5KqCwlm7LxQs4DpXeLL8esaVAGSsjAwnAVieD8KY1OSNl02xJZNrUz9kZI5+QTGqrO/TkeG4UWf8TfxWrM4CA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.49.1</title>
-            <pubDate>Thu, 03 Dec 2026 16:21:25 -0600</pubDate>
-            <link>https://github.com/asklialab/pulsar-releases/releases</link>
-            <sparkle:version>89</sparkle:version>
-            <sparkle:shortVersionString>0.49.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Arreglos
-
-- _Agentes_ · Lo que escribes a un agente **desde el iPhone** ya no se queda escrito en su terminal sin enviarse cuando la Mac va cargada: Pulsar espera a ver el texto pegado antes de pulsar Enter. Si aun así no llega a enviarlo, el iPhone te lo dice en vez de avisar de que el agente «ya tiene texto escrito».
-- _Navegador_ · Mientras inicias sesión en una página que te pasó un agente (`pulsar browser ask`), el navegador de Pulsar **deja de registrar su tráfico de red**, así que el agente no puede leer después lo que enviaste. Si Pulsar no puede garantizarlo en esa página, no te la pasa.
-
----
-
-## Fixes
-
-- _Agents_ · Messages you write to an agent **from your iPhone** no longer get stuck unsent in its terminal when your Mac is busy: Pulsar waits until the pasted text appears before pressing Return. If it still can’t send it, your iPhone tells you so instead of saying the agent “already has text typed”.
-- _Browser_ · While you sign in on a page an agent handed to you (`pulsar browser ask`), Pulsar’s browser **stops recording its network traffic**, so the agent can’t read what you sent afterwards. If Pulsar can’t guarantee this on that page, it doesn’t hand it over.
-]]></description>
-            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.49.1/Pulsar-0.49.1.dmg" length="45309160" type="application/octet-stream" sparkle:edSignature="I3nHYRft1hzV0Huu124XY2QemdyD+GnKo8FDHTSVI1VDqFnHzl4eLM1uWFcJiur/OPC6z4nnKgy/W/Bn4gSSDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.49.1/Pulsar89-88.delta" sparkle:deltaFrom="88" length="4152650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wLlg/RzzN8W6WgmbFRrHApvHRyKjjGXAUvTNjE2GDCefScEyLCQOvri8KmUXxvAuSpPampGJZP5CFxiAOF2gDw=="/>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.49.1/Pulsar89-87.delta" sparkle:deltaFrom="87" length="8940362" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rxMzZ7d9icv7adejnW6KvWCoIQii1hmduSIOEFxvE/rA6oFeYzsbYCOT71qaeYukzOqfGGe/BQL1FigA7FcRCw=="/>
             </sparkle:deltas>
         </item>
         <item>
