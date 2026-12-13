@@ -3,6 +3,50 @@
     <channel>
         <title>Pulsar</title>
         <item>
+            <title>0.53.0</title>
+            <pubDate>Sun, 13 Dec 2026 15:15:53 -0600</pubDate>
+            <link>https://github.com/asklialab/pulsar-releases/releases</link>
+            <sparkle:version>95</sparkle:version>
+            <sparkle:shortVersionString>0.53.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Lo más destacado
+
+- **Elige cuánta memoria dedicar a Pulsar.** En **Ajustes → Rendimiento** verás los perfiles en GB según la memoria de tu Mac. Para abrir otro agente, Pulsar tiene en cuenta lo que ya consumen la app, los agentes y sus procesos. Si se alcanza el presupuesto, los que ya están trabajando siguen abiertos.
+
+## Nuevo
+
+- _Rendimiento_ · **Recomendado** y **Uso extensivo** ajustan los nuevos arranques al consumo de RAM. En una Mac de 16 GB los presupuestos son 9.6 GB y 12.8 GB. El consumo puede aumentar después del arranque.
+- _Rendimiento_ · Elige un **presupuesto de disco** para las compilaciones de prueba. Al revisar la limpieza puedes seleccionar las cachés más antiguas y ver cuánto espacio recuperarías antes de confirmar.
+
+## Mejoras
+
+- _Rendimiento_ · Cuando queda poca memoria, las compilaciones adicionales esperan su turno. La cola sigue activa incluso si eliges **Sin límites** para los agentes.
+- _Agentes_ · Los agentes que prueban PulsarKit pueden compartir una compilación verificada y ejecutar sus propias pruebas por separado con `pulsar lock build --swift-batch`.
+
+---
+
+## Highlights
+
+- **Choose how much memory to give Pulsar.** In **Settings → Performance**, each profile shows a budget in GB based on your Mac’s memory. When you launch an agent, Pulsar checks how much memory the app, agents and their processes already use. If you reach the budget, agents already working stay open.
+
+## New
+
+- _Performance_ · **Recommended** and **Heavy use** adjust new launches to RAM usage. On a Mac with 16 GB, the budgets are 9.6 GB and 12.8 GB. Usage can grow after launch.
+- _Performance_ · Choose a **disk budget** for test builds. When reviewing cleanup, select the oldest caches and see how much space you could reclaim before confirming.
+
+## Improvements
+
+- _Performance_ · When memory runs low, additional builds wait their turn. The build queue stays active even if you select **Unlimited** for agents.
+- _Agents_ · Agents testing PulsarKit can share a verified build and run their own tests separately with `pulsar lock build --swift-batch`.
+]]></description>
+            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.53.0/Pulsar-0.53.0.dmg" length="47907789" type="application/octet-stream" sparkle:edSignature="QYjoF3/tdBHlXODrAewJNZDWto2GK0EFC3b2VQTEY7wsiRqCmmlIhN6BisON61EiBUcMa1f9ZVuQfifw+UQECw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.53.0/Pulsar95-94.delta" sparkle:deltaFrom="94" length="5962002" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JdEMofxPB1Ya/dzxZnGPwQFtwE/JmxyagGsqDBRwdZi4ducgul03e12dJpjIhUE7VISZCdggYFdrJ6IJwHmQAg=="/>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.53.0/Pulsar95-93.delta" sparkle:deltaFrom="93" length="12294598" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="J3pvn3oyc9XuFMeMOsFKIIjRl1LBIOVM3ua0InHfrjBkBQhIiaapJO0XHAzEXAWmXDBn4EYc3DkMgR46qDDvAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.52.0</title>
             <pubDate>Sat, 12 Dec 2026 22:17:16 -0600</pubDate>
             <link>https://github.com/asklialab/pulsar-releases/releases</link>
@@ -90,30 +134,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.51.0/Pulsar93-92.delta" sparkle:deltaFrom="92" length="5209526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="h1DejO79ejyQOqsQFe2tAsS5D64IGswg+PX+p6u+UYim2+GycsibQrBsvQIt0S9alVU3oOnqqstnNnbJ8akPDA=="/>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.51.0/Pulsar93-91.delta" sparkle:deltaFrom="91" length="5412978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="T0TCDpNxSjYwbVW8j5P9kZyXeWw1o6ran4uTAl9IvYuLUr9HyepUwCu5j1/BtOW7iDVs/EEqI7Xyx6kH+3r8Ag=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.50.2</title>
-            <pubDate>Wed, 09 Dec 2026 09:54:49 -0600</pubDate>
-            <link>https://github.com/asklialab/pulsar-releases/releases</link>
-            <sparkle:version>92</sparkle:version>
-            <sparkle:shortVersionString>0.50.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Arreglos
-
-- _Agentes_ · Las **preguntas de Claude que contestas pasada una hora** ya se responden desde el iPhone, la barra de respuesta y el orquestador, también las largas y en paneles estrechos.
-
----
-
-## Fixes
-
-- _Agents_ · **Claude questions you answer more than an hour later** can now be answered from the iPhone, the answer bar and the orchestrator, including long ones and in narrow panes.
-]]></description>
-            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.2/Pulsar-0.50.2.dmg" length="47218337" type="application/octet-stream" sparkle:edSignature="sxppMvoJvXvRe06diXAkahGQOp/mMTW5HaRzuDqU81clODWMPAW4HgW4exVXXwaendrWVfNpu9jEcOtdYby0Dg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.2/Pulsar92-91.delta" sparkle:deltaFrom="91" length="2850982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+SlRI0dzBBv6dxYaIRiH2S+3RuFkNLJxvZcyy6UfvHkTkRl7RzEnOZijnsXC7G184P0eay/ocMmLdpPW14fgCA=="/>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.2/Pulsar92-90.delta" sparkle:deltaFrom="90" length="3755878" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9hdsOcBflGNsx+fq3HGVdTP9mz4EiNko52roF+ZpFCsCv+CohyXkhuQGbfnQoRX1mIZSwfUQF/dw+yE1ww4QDw=="/>
             </sparkle:deltas>
         </item>
         <item>
