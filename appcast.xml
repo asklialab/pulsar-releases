@@ -3,6 +3,50 @@
     <channel>
         <title>Pulsar</title>
         <item>
+            <title>0.52.0</title>
+            <pubDate>Sat, 12 Dec 2026 22:17:16 -0600</pubDate>
+            <link>https://github.com/asklialab/pulsar-releases/releases</link>
+            <sparkle:version>94</sparkle:version>
+            <sparkle:shortVersionString>0.52.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Lo más destacado
+
+- **¿Quién es «Hablante 2»?.** Al terminar una reunión, Pulsar Voice la repasa **en tu Mac**. Si alguien se presentó («Hola, soy Ana»), verás **«¿Ana?»** junto a su hablante, con la frase donde lo dijo. Tú decides: confirmar, corregir el nombre u **Omitir**. Nada se renombra solo.
+
+## Nuevo
+
+- _Dictado_ · Al terminar una reunión, Pulsar Voice **propone el nombre** de quien se presentó, junto a su hablante y con la frase donde lo dijo. Confirmas, corriges u omites, y puedes volver a «Hablante 2». Reconoce presentaciones en español y necesita Apple Intelligence. El repaso se hace en tu Mac: ni el texto ni el audio salen de ella.
+- _Dictado_ · Si el repaso corrige mayúsculas, puntos o la tilde de un nombre, la reunión se lee **Revisada** y puedes volver a **Original** cuando quieras. **Marcar cambios** señala las frases donde cambió alguna palabra. La transcripción original se conserva siempre.
+- _Dictado_ · Las reuniones que ya tenías se pueden repasar desde **⋯ › Revisar la reunión**. Si un repaso tarda o falla, **Cancelar la revisión** o **Revisar de nuevo**: queda el original.
+
+## Mejoras
+
+- _Dictado_ · El **repaso de hablantes** al terminar una reunión usa la versión nueva del motor de voz, recalibrada. En nuestras 26 reuniones de prueba asigna las frases un poco mejor de media, con resultados parecidos reunión a reunión.
+
+---
+
+## Highlights
+
+- **Who is “Speaker 2”?.** When a meeting ends, Pulsar Voice goes over it **on your Mac**. If someone introduced themselves in Spanish (“Hola, soy Ana”), you’ll see **“Ana?”** next to their speaker, with the sentence where they said it. You decide: confirm, fix the name or **Skip**. Nothing gets renamed on its own.
+
+## New
+
+- _Dictation_ · When a meeting ends, Pulsar Voice **suggests the name** of anyone who introduced themselves, next to their speaker and with the sentence where they said it. You confirm, fix or skip, and you can go back to “Speaker 2”. It recognizes introductions in Spanish and needs Apple Intelligence. The review runs on your Mac: neither the text nor the audio leaves it.
+- _Dictation_ · If the review fixes capitals, full stops or the accent in a name, the meeting reads as **Reviewed** and you can switch back to **Original** at any time. **Mark changes** points out the sentences where a word changed. The original transcript is always kept.
+- _Dictation_ · Meetings you already had can be reviewed from **⋯ › Review the meeting**. If a review takes long or fails, **Cancel the review** or **Review again**: the original stays.
+
+## Improvements
+
+- _Dictation_ · The **speaker pass** at the end of a meeting uses the new version of the voice engine, recalibrated. Across our 26 test meetings it assigns sentences slightly better on average, with similar results meeting by meeting.
+]]></description>
+            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.52.0/Pulsar-0.52.0.dmg" length="48725160" type="application/octet-stream" sparkle:edSignature="HiPjzMtBGGvGTaZkte4dVErE4Mjaw/rHnecTk2Ah9QmF8VZt2Sv57J1LRHrzyHAFhgan94HMd5Uc+q2MZpJVAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.52.0/Pulsar94-93.delta" sparkle:deltaFrom="93" length="11844838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9OWKoIlKr6DFzThrGko/jibycGdn5WvpV51i8teejd99Rujp0CobwP5q48bRegAVGxKM6ZuceP6SLp769Ge9Dg=="/>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.52.0/Pulsar94-92.delta" sparkle:deltaFrom="92" length="12110902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uL9yjuTA42adFhCBmd1g/ntvom4hNxm8Ke/rvKIx/TU0EDThEp9e10UdnasC+FzTLvxItTDhYKrcMO1mhN2jAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.51.0</title>
             <pubDate>Sat, 12 Dec 2026 13:36:01 -0600</pubDate>
             <link>https://github.com/asklialab/pulsar-releases/releases</link>
@@ -70,34 +114,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.2/Pulsar92-91.delta" sparkle:deltaFrom="91" length="2850982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+SlRI0dzBBv6dxYaIRiH2S+3RuFkNLJxvZcyy6UfvHkTkRl7RzEnOZijnsXC7G184P0eay/ocMmLdpPW14fgCA=="/>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.2/Pulsar92-90.delta" sparkle:deltaFrom="90" length="3755878" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9hdsOcBflGNsx+fq3HGVdTP9mz4EiNko52roF+ZpFCsCv+CohyXkhuQGbfnQoRX1mIZSwfUQF/dw+yE1ww4QDw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.50.1</title>
-            <pubDate>Tue, 08 Dec 2026 10:03:16 -0600</pubDate>
-            <link>https://github.com/asklialab/pulsar-releases/releases</link>
-            <sparkle:version>91</sparkle:version>
-            <sparkle:shortVersionString>0.50.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Arreglos
-
-- _Agentes_ · Las **preguntas que Codex deja de fondo** mientras sigue trabajando ya no se quedan sin respuesta. Pulsar las detecta aunque se pierda el aviso de Codex, entrega la respuesta con Codex ocupado y ya no deja de mostrar las siguientes del mismo turno.
-- _Agentes_ · Las preguntas que Codex descarta al terminar su turno antes de que Pulsar las mostrara ahora se conservan para responderlas después.
-- _Agentes_ · En **paneles muy pequeños**, la respuesta a una pregunta de Codex con opciones largas ya llega a Codex.
-
----
-
-## Fixes
-
-- _Agents_ · **Questions Codex leaves in the background** while it keeps working no longer go unanswered. Pulsar picks them up even if Codex’s notification is lost, delivers the answer while Codex is busy, and no longer stops showing the next ones in the same turn.
-- _Agents_ · Questions Codex drops when its turn ends before Pulsar showed them are now kept so you can answer them afterwards.
-- _Agents_ · In **very small panes**, answers to a Codex question with long options now reach Codex.
-]]></description>
-            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.1/Pulsar-0.50.1.dmg" length="46179971" type="application/octet-stream" sparkle:edSignature="z6vb4eyiRZsrqSBi25NrRkimxyrkWFuB328fcboOdmfAHrxowCKQl9Wtjzv/32p5C5s7/MyAf1ij9xI2Be1jAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.1/Pulsar91-90.delta" sparkle:deltaFrom="90" length="3545318" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jpsKxnfGuDnb080apW+0vzAgUu0dt0j3/s0q0XTt0PP3OSGpaFBWy8EOnw8kuvLMTZPgunjLBoEIGMMpsfIZAw=="/>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.50.1/Pulsar91-89.delta" sparkle:deltaFrom="89" length="8747522" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WWzlP9pvhHX5vczDQq1NfCsip3ZWZAqtb9WQJTgYOFc/m8FjikD3ZA9SUJxv0O9KfSxneVZO4Yj9i8ajuDijBg=="/>
             </sparkle:deltas>
         </item>
         <item>
