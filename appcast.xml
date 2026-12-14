@@ -3,6 +3,66 @@
     <channel>
         <title>Pulsar</title>
         <item>
+            <title>0.55.0</title>
+            <pubDate>Sun, 13 Dec 2026 23:31:42 -0600</pubDate>
+            <link>https://github.com/asklialab/pulsar-releases/releases</link>
+            <sparkle:version>97</sparkle:version>
+            <sparkle:shortVersionString>0.55.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Lo más destacado
+
+- **Consumo.** En Historial › Consumo (⌘⇧U) ves **cuánto costaría a precio de API** lo que usan tus agentes, por día, modelo y proveedor, con sus tokens y los límites de tu plan. Es una referencia, no tu factura.
+
+## A tener en cuenta
+
+- _Rendimiento_ · Para contar **toda la Mac**, y no solo los paneles de Pulsar, Consumo te pide permiso una vez. Lee en la Mac el historial de Claude Code y Codex y guarda 180 días de uso, modelos, horas y claves para no contar dos veces, nunca el texto de tus conversaciones. Nada sale de la Mac. Se retira en Ajustes › Rendimiento › Historial, y al retirarlo se borra lo leído fuera de Pulsar.
+- _Ajustes_ · Con **Pulsar para iPhone 0.15.0** (TestFlight) el iPhone vuelve antes a la red local, no envía nada dos veces y no mezcla lo de dos Mac. Sigue funcionando con versiones anteriores del iPhone.
+
+## Nuevo
+
+- _Rendimiento_ · **Consumo** en Historial: coste, tokens y límites de tus agentes en 24 h, 7, 30 o 180 días. Un modelo sin tarifa dice «sin precio» en vez de sumar 0. Se abre con ⌘⇧U o desde «Ver consumo en Historial» en Límites.
+
+## Mejoras
+
+- _Agentes_ · Con el **relevo automático**, Claude recibe un solo aviso al cruzar el umbral y decide si le conviene cambiar de sesión. Si ya está terminando, puede acabar sin escribir un traspaso. Pulsar ya no abre otro turno al llegar al límite.
+- _Ajustes_ · La Mac **recupera sola la conexión con el iPhone** cuando se cortan la red local o el relé, sin reiniciar Pulsar. Si dejas de emparejar un iPhone o cambia tu plan, deja de aceptarlo también por la red local.
+
+## Arreglos
+
+- _Ajustes_ · Sin plan, **Historial y Novedades** ya no quedan tapados por la pantalla de la prueba: se abren encima, como Ajustes.
+
+---
+
+## Highlights
+
+- **Usage.** In History › Usage (⌘⇧U) you see **what your agents’ usage would cost at API prices**, by day, model and provider, with their tokens and your plan’s limits. It’s a reference, not your bill.
+
+## Good to know
+
+- _Performance_ · To count **your whole Mac**, not just Pulsar’s panes, Usage asks for permission once. It reads the Claude Code and Codex history on your Mac and keeps 180 days of usage, models, times and keys to avoid counting twice, never the text of your conversations. Nothing leaves your Mac. You can withdraw it in Settings › Performance › History, which deletes what was read outside Pulsar.
+- _Settings_ · With **Pulsar for iPhone 0.15.0** (TestFlight) the iPhone returns to the local network sooner, never sends anything twice and doesn't mix up two Macs. Older iPhone versions keep working.
+
+## New
+
+- _Performance_ · **Usage** in History: your agents’ cost, tokens and limits over 24 h, 7, 30 or 180 days. A model without a rate says “no price” instead of adding 0. Open it with ⌘⇧U or from “See usage in History” in Limits.
+
+## Improvements
+
+- _Agents_ · With **automatic handoff**, Claude gets one notice when it crosses the threshold and decides whether to switch sessions. If it’s nearly done, it can finish without writing a handoff. Pulsar no longer starts another turn when it reaches the limit.
+- _Settings_ · Your Mac **restores the iPhone connection on its own** when the local network or the relay drops, without restarting Pulsar. If you unpair an iPhone or your plan changes, it stops accepting it over the local network too.
+
+## Fixes
+
+- _Settings_ · Without a plan, **History and What’s New** are no longer covered by the trial screen: they open on top, like Settings.
+]]></description>
+            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.0/Pulsar-0.55.0.dmg" length="48633637" type="application/octet-stream" sparkle:edSignature="fexDgHv8RlntF0rfhEiqGO3MkDqmu/qE2CLISbV81vuzZ9mYOGTBpdYBzqaDlGH0L8zbjkFK16B0Oi1prFcmBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.0/Pulsar97-96.delta" sparkle:deltaFrom="96" length="7189618" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hwqzq5JXPO5ceVJJEw4zHA3nadBPwpTBLUET8CEIkBp4XOwZTPQO9nb0/gSxC1vFBpGrhurFBIhQxcxxorvlDQ=="/>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.0/Pulsar97-95.delta" sparkle:deltaFrom="95" length="7825482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wEhyck+aAWag6/+m1AaDYS2uax0+HiNkr1gjeGRe4VaeerfLjQyWGG0dKmKXkV2kAql+cTow0PsQYAt3HdfoAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.54.0</title>
             <pubDate>Sun, 13 Dec 2026 18:09:40 -0600</pubDate>
             <link>https://github.com/asklialab/pulsar-releases/releases</link>
@@ -88,50 +148,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.53.0/Pulsar95-94.delta" sparkle:deltaFrom="94" length="5962002" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JdEMofxPB1Ya/dzxZnGPwQFtwE/JmxyagGsqDBRwdZi4ducgul03e12dJpjIhUE7VISZCdggYFdrJ6IJwHmQAg=="/>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.53.0/Pulsar95-93.delta" sparkle:deltaFrom="93" length="12294598" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="J3pvn3oyc9XuFMeMOsFKIIjRl1LBIOVM3ua0InHfrjBkBQhIiaapJO0XHAzEXAWmXDBn4EYc3DkMgR46qDDvAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.52.0</title>
-            <pubDate>Sat, 12 Dec 2026 22:17:16 -0600</pubDate>
-            <link>https://github.com/asklialab/pulsar-releases/releases</link>
-            <sparkle:version>94</sparkle:version>
-            <sparkle:shortVersionString>0.52.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Lo más destacado
-
-- **¿Quién es «Hablante 2»?.** Al terminar una reunión, Pulsar Voice la repasa **en tu Mac**. Si alguien se presentó («Hola, soy Ana»), verás **«¿Ana?»** junto a su hablante, con la frase donde lo dijo. Tú decides: confirmar, corregir el nombre u **Omitir**. Nada se renombra solo.
-
-## Nuevo
-
-- _Dictado_ · Al terminar una reunión, Pulsar Voice **propone el nombre** de quien se presentó, junto a su hablante y con la frase donde lo dijo. Confirmas, corriges u omites, y puedes volver a «Hablante 2». Reconoce presentaciones en español y necesita Apple Intelligence. El repaso se hace en tu Mac: ni el texto ni el audio salen de ella.
-- _Dictado_ · Si el repaso corrige mayúsculas, puntos o la tilde de un nombre, la reunión se lee **Revisada** y puedes volver a **Original** cuando quieras. **Marcar cambios** señala las frases donde cambió alguna palabra. La transcripción original se conserva siempre.
-- _Dictado_ · Las reuniones que ya tenías se pueden repasar desde **⋯ › Revisar la reunión**. Si un repaso tarda o falla, **Cancelar la revisión** o **Revisar de nuevo**: queda el original.
-
-## Mejoras
-
-- _Dictado_ · El **repaso de hablantes** al terminar una reunión usa la versión nueva del motor de voz, recalibrada. En nuestras 26 reuniones de prueba asigna las frases un poco mejor de media, con resultados parecidos reunión a reunión.
-
----
-
-## Highlights
-
-- **Who is “Speaker 2”?.** When a meeting ends, Pulsar Voice goes over it **on your Mac**. If someone introduced themselves in Spanish (“Hola, soy Ana”), you’ll see **“Ana?”** next to their speaker, with the sentence where they said it. You decide: confirm, fix the name or **Skip**. Nothing gets renamed on its own.
-
-## New
-
-- _Dictation_ · When a meeting ends, Pulsar Voice **suggests the name** of anyone who introduced themselves, next to their speaker and with the sentence where they said it. You confirm, fix or skip, and you can go back to “Speaker 2”. It recognizes introductions in Spanish and needs Apple Intelligence. The review runs on your Mac: neither the text nor the audio leaves it.
-- _Dictation_ · If the review fixes capitals, full stops or the accent in a name, the meeting reads as **Reviewed** and you can switch back to **Original** at any time. **Mark changes** points out the sentences where a word changed. The original transcript is always kept.
-- _Dictation_ · Meetings you already had can be reviewed from **⋯ › Review the meeting**. If a review takes long or fails, **Cancel the review** or **Review again**: the original stays.
-
-## Improvements
-
-- _Dictation_ · The **speaker pass** at the end of a meeting uses the new version of the voice engine, recalibrated. Across our 26 test meetings it assigns sentences slightly better on average, with similar results meeting by meeting.
-]]></description>
-            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.52.0/Pulsar-0.52.0.dmg" length="48725160" type="application/octet-stream" sparkle:edSignature="HiPjzMtBGGvGTaZkte4dVErE4Mjaw/rHnecTk2Ah9QmF8VZt2Sv57J1LRHrzyHAFhgan94HMd5Uc+q2MZpJVAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.52.0/Pulsar94-93.delta" sparkle:deltaFrom="93" length="11844838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9OWKoIlKr6DFzThrGko/jibycGdn5WvpV51i8teejd99Rujp0CobwP5q48bRegAVGxKM6ZuceP6SLp769Ge9Dg=="/>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.52.0/Pulsar94-92.delta" sparkle:deltaFrom="92" length="12110902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uL9yjuTA42adFhCBmd1g/ntvom4hNxm8Ke/rvKIx/TU0EDThEp9e10UdnasC+FzTLvxItTDhYKrcMO1mhN2jAw=="/>
             </sparkle:deltas>
         </item>
         <item>
