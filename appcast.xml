@@ -3,6 +3,46 @@
     <channel>
         <title>Pulsar</title>
         <item>
+            <title>0.55.4</title>
+            <pubDate>Tue, 15 Dec 2026 04:07:17 -0600</pubDate>
+            <link>https://github.com/asklialab/pulsar-releases/releases</link>
+            <sparkle:version>101</sparkle:version>
+            <sparkle:shortVersionString>0.55.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Mejoras
+
+- _Navegador_ · En páginas con muchos controles, el agente aprovecha una sola medición de cada elemento para saber si se ve y si algo lo tapa. Las vistas previas también ajustan la captura a la densidad de la pantalla.
+- _Rendimiento_ · Ramas evita repetir cálculos de otros espacios de trabajo y la galería consulta menos veces cada archivo al cargar sus miniaturas.
+- _Agentes_ · Cuando llegan varios mensajes de agentes seguidos, Pulsar agrupa los cambios y prepara el guardado en segundo plano para que puedas seguir escribiendo con fluidez.
+
+## Arreglos
+
+- _Navegador_ · El **cursor del agente** sigue más de cerca los clics y la escritura. Si el agente hace varias cosas seguidas, la flecha cambia de rumbo desde donde la ves.
+- _Navegador_ · Si una página oculta no respondía o estaba reproduciendo contenido, Pulsar vuelve a comprobar si ya puede dejarla en reposo. Los formularios pendientes y las sesiones en uso siguen protegidos.
+- _Navegador_ · Las miniaturas ocultan el contenido de las ventanas privadas y de las páginas que el agente te cede para iniciar sesión. La escritura con teclado real también queda oculta en el historial de acciones.
+
+---
+
+## Improvements
+
+- _Browser_ · On pages with many controls, the agent measures each element once to check whether it’s visible and whether anything covers it. Previews also account for the display’s pixel density.
+- _Performance_ · Branches avoids repeating layout work for other workspaces, and the gallery checks each file fewer times when loading thumbnails.
+- _Agents_ · When several agent messages arrive at once, Pulsar groups the changes and prepares them for saving in the background to keep typing responsive.
+
+## Fixes
+
+- _Browser_ · The **agent cursor** follows clicks and typing more closely. When the agent acts in quick succession, the pointer changes course from its current position.
+- _Browser_ · If a hidden page was unresponsive or playing media, Pulsar checks again to see if it can go to sleep. Unsent forms and active sessions stay protected.
+- _Browser_ · Thumbnails hide private windows and pages an agent hands over for sign-in. Text typed with real keyboard input is also hidden in the action history.
+]]></description>
+            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.4/Pulsar-0.55.4.dmg" length="48663577" type="application/octet-stream" sparkle:edSignature="jQ3K97ny6Ycu92Qw4CQD/6dzYmylVNVknVYOSkEZ9+DqrUMNvBz7OKZPJgYO8CJa+gmHHH4fi39b13vNXkaWCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.4/Pulsar101-100.delta" sparkle:deltaFrom="100" length="5922354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iucZ4fLvy2aJ2IBzWH6kMEOKLCapkiR0mjmiy0ZDYGNEIEtxLULE/P5RjsGdTqWouheTmBRDIxpveEAiCo60CQ=="/>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.4/Pulsar101-99.delta" sparkle:deltaFrom="99" length="6215754" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AgHiKzOeZP+R7+j/45HS0Rq5woSYPkE3XldwWucakslZBtANSXm8yhOHxPt+j4BO03bk+tTdZ3zXna7DJF1UCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.55.3</title>
             <pubDate>Mon, 14 Dec 2026 21:26:57 -0600</pubDate>
             <link>https://github.com/asklialab/pulsar-releases/releases</link>
@@ -64,32 +104,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.2/Pulsar99-98.delta" sparkle:deltaFrom="98" length="4781226" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qNyx4gCsoXE8YvwejQUBuL9fs1gcGGPUPBmZsfX7UX3ezN0qkiU/c6OoY3dhGNAiTQCO5RXIVglTQDeE/nsBCA=="/>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.2/Pulsar99-97.delta" sparkle:deltaFrom="97" length="5449114" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0eMRa0nYPgbfHS92/soQaPJLDPkdonIhfOH1lgoQQYGcEsqTHtSr42urVA21sP2htrY/B3TE0nZcwwVV7MG8Bw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.55.1</title>
-            <pubDate>Mon, 14 Dec 2026 03:39:04 -0600</pubDate>
-            <link>https://github.com/asklialab/pulsar-releases/releases</link>
-            <sparkle:version>98</sparkle:version>
-            <sparkle:shortVersionString>0.55.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Arreglos
-
-- _Rendimiento_ · Volver a **Consumo** mientras se lee el historial ya no lo deja en blanco: se ven las cifras leídas hasta ese momento.
-- _Agentes_ · El **relevo automático** de un agente de Claude ya no se queda esperando para siempre al vigilante de archivos de Claude Code: cuando el agente escribe su traspaso, el relevo llega.
-
----
-
-## Fixes
-
-- _Performance_ · Going back to **Usage** while your history is still being read no longer leaves it blank: you see the figures read so far.
-- _Agents_ · A Claude agent’s **automatic handoff** no longer waits forever on Claude Code’s own file watcher: once the agent writes its handoff, the handoff happens.
-]]></description>
-            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.1/Pulsar-0.55.1.dmg" length="49785188" type="application/octet-stream" sparkle:edSignature="t0Mh9UFGbyixq4C5tDyo1q8gc4zMIZ7vDYBr+cKl+2To6CtvtqrXeuEWBC1V06D0ZPky0GDNxcmijy61bj3TBg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.1/Pulsar98-97.delta" sparkle:deltaFrom="97" length="5050254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="s88Uqi5l17E+IQ+5ZOFvBE1FbeFqluMwu6sVJ56575k3KwdCaz6mBqvfeqonGiFyQCR9s1/xclaBnMVP9+R4DQ=="/>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.1/Pulsar98-96.delta" sparkle:deltaFrom="96" length="7218518" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="y+wAtP2pHoVHBlLw//usyAGvCUsjDm6rbdD+y5w4ms3v6tUd+1fGjxtCIrMoI1BMRSuZCI5sXHHOMORdMIgsDw=="/>
             </sparkle:deltas>
         </item>
         <item>
