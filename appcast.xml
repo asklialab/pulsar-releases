@@ -3,6 +3,42 @@
     <channel>
         <title>Pulsar</title>
         <item>
+            <title>0.55.2</title>
+            <pubDate>Mon, 14 Dec 2026 20:24:56 -0600</pubDate>
+            <link>https://github.com/asklialab/pulsar-releases/releases</link>
+            <sparkle:version>99</sparkle:version>
+            <sparkle:shortVersionString>0.55.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Mejoras
+
+- _Rendimiento_ · Pulsar usa menos memoria temporal al leer **conversaciones largas** y evita copiar el historial completo con cada mensaje nuevo.
+- _Rendimiento_ · El **medidor de recursos** y los controles de memoria de los agentes comparten las mediciones que coinciden. Pulsar también evita recorrer dos veces los mismos procesos.
+- _Rendimiento_ · Cuando **Consumo** guarda datos en segundo plano, deja el cálculo de las gráficas y los totales para cuando abras el informe.
+
+## Arreglos
+
+- _Agentes_ · **Codex** puede mostrar una pregunta o el fin de un turno aunque justo antes se haya escrito una línea demasiado larga en la conversación.
+
+---
+
+## Improvements
+
+- _Performance_ · Pulsar uses less temporary memory when reading **long conversations** and avoids copying the full history with each new message.
+- _Performance_ · The **resource meter** and agent memory checks now share measurements when they run at the same time. Pulsar also avoids scanning the same process tree twice.
+- _Performance_ · When **Usage** saves data in the background, it waits until you open the report to calculate charts and totals.
+
+## Fixes
+
+- _Agents_ · **Codex** can show a question or the end of a turn even if the previous line in the conversation was too long to read.
+]]></description>
+            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.2/Pulsar-0.55.2.dmg" length="47844653" type="application/octet-stream" sparkle:edSignature="kM44Se/oLn/YN2oOT1mF5iXOO2S1uqjs9jL1YgGMrMUOqjEpzHJnxfREDIrJC4ZV4z9ECaQeEhDanQXsl25sBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.2/Pulsar99-98.delta" sparkle:deltaFrom="98" length="4781226" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qNyx4gCsoXE8YvwejQUBuL9fs1gcGGPUPBmZsfX7UX3ezN0qkiU/c6OoY3dhGNAiTQCO5RXIVglTQDeE/nsBCA=="/>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.2/Pulsar99-97.delta" sparkle:deltaFrom="97" length="5449114" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0eMRa0nYPgbfHS92/soQaPJLDPkdonIhfOH1lgoQQYGcEsqTHtSr42urVA21sP2htrY/B3TE0nZcwwVV7MG8Bw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.55.1</title>
             <pubDate>Mon, 14 Dec 2026 03:39:04 -0600</pubDate>
             <link>https://github.com/asklialab/pulsar-releases/releases</link>
@@ -86,50 +122,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.0/Pulsar97-96.delta" sparkle:deltaFrom="96" length="7189618" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hwqzq5JXPO5ceVJJEw4zHA3nadBPwpTBLUET8CEIkBp4XOwZTPQO9nb0/gSxC1vFBpGrhurFBIhQxcxxorvlDQ=="/>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.0/Pulsar97-95.delta" sparkle:deltaFrom="95" length="7825482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wEhyck+aAWag6/+m1AaDYS2uax0+HiNkr1gjeGRe4VaeerfLjQyWGG0dKmKXkV2kAql+cTow0PsQYAt3HdfoAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.54.0</title>
-            <pubDate>Sun, 13 Dec 2026 18:09:40 -0600</pubDate>
-            <link>https://github.com/asklialab/pulsar-releases/releases</link>
-            <sparkle:version>96</sparkle:version>
-            <sparkle:shortVersionString>0.54.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Lo más destacado
-
-- **Tus dispositivos.** Vincula otra Mac con tu misma cuenta y verás sus agentes **dentro del espacio que compartís**. Los agentes de las dos pueden preguntarse y avisarse. Vinculas una vez, con un código en cada Mac, y eliges qué proyecto compartes y en qué sentido.
-
-## A tener en cuenta
-
-- _Tus dispositivos_ · Un agente de otra Mac **no tiene tu autoridad**: lo que manda llega como mensaje de otro agente y, si el tuyo trabaja sin permisos, lo confirmas tú antes de que lo lea.
-- _Tus dispositivos_ · Necesita Pulsar Cloud con la prueba o un plan de pago. Por ahora es entre Mac; Windows llegará más adelante. Si pierdes acceso a todas tus Mac, corta los vínculos desde **pulsar.asklia.co/baja**.
-
-## Nuevo
-
-- _Tus dispositivos_ · **Tus dispositivos**: vincula otra Mac con tu cuenta tecleando un código en cada una. Sus agentes salen bajo el espacio compartido, con su estado, su rama y su último reporte. Pausar, compartir otro proyecto o quitar la Mac está en su ficha y en Ajustes › Cuenta y equipo.
-- _Agentes_ · Los agentes ven también los de tu otra Mac con `pulsar agent who` y les escriben con `pulsar agent send <dispositivo>/<id>`. Los mensajes van cifrados de extremo a extremo.
-
----
-
-## Highlights
-
-- **Your devices.** Link another Mac with the same account and you’ll see its agents **inside the space you share**. Agents on both can ask each other questions and send notes. You link once, with a code on each Mac, and choose which project you share and in which direction.
-
-## Good to know
-
-- _Your devices_ · An agent on another Mac **doesn’t have your authority**: what it sends arrives as a message from another agent and, if yours runs without permissions, you confirm it before it reads it.
-- _Your devices_ · Requires Pulsar Cloud with the trial or a paid plan. For now it works between Macs; Windows will come later. If you lose access to all your Macs, cut the links at **pulsar.asklia.co/baja**.
-
-## New
-
-- _Your devices_ · **Your devices**: link another Mac to your account by typing a code on each one. Its agents appear under the shared space, with their status, branch and latest report. Pause, share another project or remove the Mac from its card or from Settings › Account and team.
-- _Agents_ · Agents also see the ones on your other Mac with `pulsar agent who` and write to them with `pulsar agent send <device>/<id>`. Messages are end-to-end encrypted.
-]]></description>
-            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.54.0/Pulsar-0.54.0.dmg" length="49085212" type="application/octet-stream" sparkle:edSignature="sRVsFu/U5d12niC0Gdnoheij4a2nrJLZCJbnSjtX9ySDIg1v1ocOMzgoflyQDBB63D+YGaO8I7yHoHtBT+7fAg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.54.0/Pulsar96-95.delta" sparkle:deltaFrom="95" length="6149734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QgoqCqbLJ7dvZGNSdQI90WgFzyS9E1CamSCmvIFTK1ac1NrqAWk2LRHGcL1ezKbJ3EtO8wqDoQnI6BZsyMNjBw=="/>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.54.0/Pulsar96-94.delta" sparkle:deltaFrom="94" length="7090050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DaPN6fWs2l+oguDRS00sToolgjpCRlgeyYEoSY8tbDva2ethdR0hMJ1m2lg2078a2IAxyON39glatNYmIc+XAw=="/>
             </sparkle:deltas>
         </item>
         <item>
