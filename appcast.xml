@@ -3,6 +3,38 @@
     <channel>
         <title>Pulsar</title>
         <item>
+            <title>0.55.6</title>
+            <pubDate>Thu, 17 Dec 2026 22:43:58 -0600</pubDate>
+            <link>https://github.com/asklialab/pulsar-releases/releases</link>
+            <sparkle:version>102</sparkle:version>
+            <sparkle:shortVersionString>0.55.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Arreglos
+
+- _Agentes_ · Los agentes abiertos siguen recibiendo mensajes y respuestas cuando **se actualiza Claude** o Codex. Antes dejaban de recibirlos hasta que los cerrabas y reanudabas.
+- _Agentes_ · Los **relevos** vuelven a hacerse: el de un agente de Claude ya no se queda parado tras escribir su traspaso, y Pulsar ya no deja su petición pegada en la caja de texto.
+- _Agentes_ · Al **reanudar** sesiones de Codex vuelves a ver su título y su conversación.
+- _Navegador_ · Si un agente cambia el tamaño de la página y enseguida abre otra, se carga la nueva.
+- _Paneles_ · **Abrir en el editor** reconoce Devin, el nuevo nombre de Windsurf.
+
+---
+
+## Fixes
+
+- _Agents_ · Open agents keep getting messages and answers after a **Claude update** or a Codex one. Before, they stopped getting them until you closed and resumed them.
+- _Agents_ · **Handoffs** work again: a Claude agent’s handoff no longer gets stuck after it writes it, and Pulsar no longer leaves its request pasted in the text box.
+- _Agents_ · When you **resume** Codex sessions, you see their title and conversation again.
+- _Browser_ · If an agent changes the page size and opens another page right away, the new one loads.
+- _Panes_ · **Open in editor** recognizes Devin, the new name for Windsurf.
+]]></description>
+            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.6/Pulsar-0.55.6.dmg" length="48625545" type="application/octet-stream" sparkle:edSignature="qG8D4nf71wSUJry8ZBA7dGdUMCEMx8SsOrv2lI8fr4Vp7UBmGK+mFBYH52zJENx9DkTT91E6dq7oWOcELcZVDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.6/Pulsar102-101.delta" sparkle:deltaFrom="101" length="7332086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OQn5MZZftf5pRtwDUBD+GsBktzBhdgcK0AJFWS1tlLUiiQl+pdQ49QJw4+1+WUWESeALFabXpwFQVy1QPbhqDg=="/>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.6/Pulsar102-100.delta" sparkle:deltaFrom="100" length="7776698" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7+rYxTA9HOENQaOc7lKfsCHxLN5ghUdAbblulL4ZyWz9KEaBdZRMcMKDzJhb6989t5rkJiuj76EiKYU0asB5Dw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.55.4</title>
             <pubDate>Tue, 15 Dec 2026 04:07:17 -0600</pubDate>
             <link>https://github.com/asklialab/pulsar-releases/releases</link>
@@ -68,42 +100,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.3/Pulsar100-99.delta" sparkle:deltaFrom="99" length="3835826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1nIW152EfzlLK1O5SQA5ByaMnO7HGKkMyjqj058Nha0dsLqX2zbmAATy/h1zf91ER9slV69i6ctQ3I3VfBkmCQ=="/>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.3/Pulsar100-98.delta" sparkle:deltaFrom="98" length="5079534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wejpz5/afSYB1BSr3V34zQzDJA+kb/Iv+mzL5x3TdgsnyZImfltRq2u7I2mLvzHQBojJL+afjdXQlse+ahaoDg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.55.2</title>
-            <pubDate>Mon, 14 Dec 2026 20:24:56 -0600</pubDate>
-            <link>https://github.com/asklialab/pulsar-releases/releases</link>
-            <sparkle:version>99</sparkle:version>
-            <sparkle:shortVersionString>0.55.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Mejoras
-
-- _Rendimiento_ · Pulsar usa menos memoria temporal al leer **conversaciones largas** y evita copiar el historial completo con cada mensaje nuevo.
-- _Rendimiento_ · El **medidor de recursos** y los controles de memoria de los agentes comparten las mediciones que coinciden. Pulsar también evita recorrer dos veces los mismos procesos.
-- _Rendimiento_ · Cuando **Consumo** guarda datos en segundo plano, deja el cálculo de las gráficas y los totales para cuando abras el informe.
-
-## Arreglos
-
-- _Agentes_ · **Codex** puede mostrar una pregunta o el fin de un turno aunque justo antes se haya escrito una línea demasiado larga en la conversación.
-
----
-
-## Improvements
-
-- _Performance_ · Pulsar uses less temporary memory when reading **long conversations** and avoids copying the full history with each new message.
-- _Performance_ · The **resource meter** and agent memory checks now share measurements when they run at the same time. Pulsar also avoids scanning the same process tree twice.
-- _Performance_ · When **Usage** saves data in the background, it waits until you open the report to calculate charts and totals.
-
-## Fixes
-
-- _Agents_ · **Codex** can show a question or the end of a turn even if the previous line in the conversation was too long to read.
-]]></description>
-            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.2/Pulsar-0.55.2.dmg" length="47844653" type="application/octet-stream" sparkle:edSignature="kM44Se/oLn/YN2oOT1mF5iXOO2S1uqjs9jL1YgGMrMUOqjEpzHJnxfREDIrJC4ZV4z9ECaQeEhDanQXsl25sBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.2/Pulsar99-98.delta" sparkle:deltaFrom="98" length="4781226" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qNyx4gCsoXE8YvwejQUBuL9fs1gcGGPUPBmZsfX7UX3ezN0qkiU/c6OoY3dhGNAiTQCO5RXIVglTQDeE/nsBCA=="/>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.2/Pulsar99-97.delta" sparkle:deltaFrom="97" length="5449114" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0eMRa0nYPgbfHS92/soQaPJLDPkdonIhfOH1lgoQQYGcEsqTHtSr42urVA21sP2htrY/B3TE0nZcwwVV7MG8Bw=="/>
             </sparkle:deltas>
         </item>
         <item>
