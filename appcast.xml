@@ -3,6 +3,46 @@
     <channel>
         <title>Pulsar</title>
         <item>
+            <title>0.57.1</title>
+            <pubDate>Sat, 19 Dec 2026 15:28:32 -0600</pubDate>
+            <link>https://github.com/asklialab/pulsar-releases/releases</link>
+            <sparkle:version>105</sparkle:version>
+            <sparkle:shortVersionString>0.57.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Lo más destacado
+
+- **Usa tu llave y sigue en Pulsar.** En el navegador de Pulsar, elige **⋯ → Usar una llave de acceso…**. Entra en la ventana temporal de Chrome y vuelve a **Continuar en Pulsar**. En sitios compatibles, tú y tus agentes podrán usar la cuenta en los paneles normales sin repetir el acceso.
+
+## A tener en cuenta
+
+- _Navegador_ · Necesitas Google Chrome y una llave disponible en ese navegador. Pulsar conserva las cookies compatibles del sitio. Los paneles privados y los perfiles separados mantienen sus propias sesiones. Si el sitio exige volver a entrar, prueba otro método en Pulsar.
+
+## Arreglos
+
+- _Agentes_ · Al elegir **Persistente** en el selector de Codex o pedirlo por voz o a otro agente, Pulsar conserva el esfuerzo de Astra 6.3 para esa tarea. Si el modelo no lo admite, te avisa antes de empezar.
+
+---
+
+## Highlights
+
+- **Use your passkey and continue in Pulsar.** In the Pulsar browser, choose **⋯ → Use a passkey…**. Sign in through the temporary Chrome window, then choose **Continue in Pulsar**. On supported sites, you and your agents can use the account in regular panels without signing in again.
+
+## Good to know
+
+- _Browser_ · You need Google Chrome and a passkey available in that browser. Pulsar keeps compatible cookies for the site. Private panels and separate profiles keep their own sessions. If the site asks you to sign in again, try another method in Pulsar.
+
+## Fixes
+
+- _Agents_ · When you select **Persistent** in Codex or request it by voice or through another agent, Pulsar keeps the Astra 6.3 effort for that task. If the model doesn’t support it, Pulsar lets you know before starting.
+]]></description>
+            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.57.1/Pulsar-0.57.1.dmg" length="50188057" type="application/octet-stream" sparkle:edSignature="WX4IUUUgUVqUSnIBZL0uSCOVL1yhf0+nbxbPOxt5fsjvroknC30bTj9I+Q4JmTgS+wPM3LNqVDiL+erc5ukYDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.57.1/Pulsar105-104.delta" sparkle:deltaFrom="104" length="5627614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="V4VwYtbvp3J1g8QTFNnGUnW4CLd7MTH8+syzdxtTy+E5M/yZE2EflawNx7/Gt/BlHU9LBeKilL1QSQzVV/BeBQ=="/>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.57.1/Pulsar105-103.delta" sparkle:deltaFrom="103" length="9329038" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2Uqk5pwXiHgSB5AR+DoKGmapoCfiR+ACfaDIKPiORmxbaYZdke1VALc7Ab8EnYuZ7bLr4TiMw/0UjjsGlxktAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.57.0</title>
             <pubDate>Sat, 19 Dec 2026 12:54:13 -0600</pubDate>
             <link>https://github.com/asklialab/pulsar-releases/releases</link>
@@ -130,38 +170,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.56.0/Pulsar103-102.delta" sparkle:deltaFrom="102" length="7206946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mz1jSVg4Ogq842/v+P5L+YecildGBB/1h1KwdVRhtwAbNWL8lStBUTjgBWbnGCzsjpP7I5e7uw5zzEeBwVsoDg=="/>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.56.0/Pulsar103-101.delta" sparkle:deltaFrom="101" length="8655258" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VRmQrkC3MmimcT6K48RDtmTXSyNP8a02bPsE8IIpB8g3X6raeJY3JobVMQc2pvZkrPGFCfJzxYd+GdSXK0O/Bg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.55.6</title>
-            <pubDate>Thu, 17 Dec 2026 22:43:58 -0600</pubDate>
-            <link>https://github.com/asklialab/pulsar-releases/releases</link>
-            <sparkle:version>102</sparkle:version>
-            <sparkle:shortVersionString>0.55.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Arreglos
-
-- _Agentes_ · Los agentes abiertos siguen recibiendo mensajes y respuestas cuando **se actualiza Claude** o Codex. Antes dejaban de recibirlos hasta que los cerrabas y reanudabas.
-- _Agentes_ · Los **relevos** vuelven a hacerse: el de un agente de Claude ya no se queda parado tras escribir su traspaso, y Pulsar ya no deja su petición pegada en la caja de texto.
-- _Agentes_ · Al **reanudar** sesiones de Codex vuelves a ver su título y su conversación.
-- _Navegador_ · Si un agente cambia el tamaño de la página y enseguida abre otra, se carga la nueva.
-- _Paneles_ · **Abrir en el editor** reconoce Devin, el nuevo nombre de Windsurf.
-
----
-
-## Fixes
-
-- _Agents_ · Open agents keep getting messages and answers after a **Claude update** or a Codex one. Before, they stopped getting them until you closed and resumed them.
-- _Agents_ · **Handoffs** work again: a Claude agent’s handoff no longer gets stuck after it writes it, and Pulsar no longer leaves its request pasted in the text box.
-- _Agents_ · When you **resume** Codex sessions, you see their title and conversation again.
-- _Browser_ · If an agent changes the page size and opens another page right away, the new one loads.
-- _Panes_ · **Open in editor** recognizes Devin, the new name for Windsurf.
-]]></description>
-            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.6/Pulsar-0.55.6.dmg" length="48625545" type="application/octet-stream" sparkle:edSignature="qG8D4nf71wSUJry8ZBA7dGdUMCEMx8SsOrv2lI8fr4Vp7UBmGK+mFBYH52zJENx9DkTT91E6dq7oWOcELcZVDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.6/Pulsar102-101.delta" sparkle:deltaFrom="101" length="7332086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OQn5MZZftf5pRtwDUBD+GsBktzBhdgcK0AJFWS1tlLUiiQl+pdQ49QJw4+1+WUWESeALFabXpwFQVy1QPbhqDg=="/>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.55.6/Pulsar102-100.delta" sparkle:deltaFrom="100" length="7776698" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7+rYxTA9HOENQaOc7lKfsCHxLN5ghUdAbblulL4ZyWz9KEaBdZRMcMKDzJhb6989t5rkJiuj76EiKYU0asB5Dw=="/>
             </sparkle:deltas>
         </item>
         <item>
