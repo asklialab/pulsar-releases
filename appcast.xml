@@ -3,6 +3,56 @@
     <channel>
         <title>Pulsar</title>
         <item>
+            <title>0.59.0</title>
+            <pubDate>Sun, 20 Dec 2026 15:05:30 -0600</pubDate>
+            <link>https://github.com/asklialab/pulsar-releases/releases</link>
+            <sparkle:version>107</sparkle:version>
+            <sparkle:shortVersionString>0.59.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Lo más destacado
+
+- **Un punto dice dónde se trabaja.** Los espacios cerrados de la barra lateral llevan un punto con el estado más urgente de sus agentes: azul si trabajan y ámbar si te esperan. Los que están en calma se atenúan. Pasa el puntero por un espacio para ver sus agentes e ir a cualquiera con un clic, también con el teclado.
+
+## Nuevo
+
+- _Barra lateral_ · Los espacios usan el icono de su proyecto si la carpeta tiene uno (por ejemplo, el favicon de una web). Puedes seguir eligiendo la inicial o un símbolo en cada espacio.
+
+## Mejoras
+
+- _Agentes_ · Los agentes pueden consultar cómo está su relevo con `pulsar agent relevo`: contexto, umbral y qué lo impide.
+
+## Arreglos
+
+- _Agentes_ · Un agente que entrega su traspaso ya no se queda esperando a un relevo que no llega. Si algo lo impide, como una orden suya que sigue en marcha o ajustes que cambiaron, Pulsar se lo dice y la tarea sigue siendo suya. Nunca se releva con un traspaso desactualizado.
+- _Agentes_ · **Relevar ahora** funciona con Codex: el relevo ya no se queda esperando después de que el agente escribe su traspaso.
+
+---
+
+## Highlights
+
+- **A dot shows where work is happening.** Closed spaces in the sidebar show a dot with the most urgent state of their agents: blue when they’re working and amber when they’re waiting for you. Quiet spaces fade back. Hover over a space to see its agents and jump to any of them with a click, or with the keyboard.
+
+## New
+
+- _Sidebar_ · Spaces use their project’s icon when the folder has one (for example, a website’s favicon). You can still choose the initial or a symbol for each space.
+
+## Improvements
+
+- _Agents_ · Agents can check how their handoff stands with `pulsar agent relevo`: context, threshold and what’s in the way.
+
+## Fixes
+
+- _Agents_ · An agent that writes its handoff no longer waits for a replacement that never comes. If something gets in the way, such as one of its own commands still running or changed settings, Pulsar tells it and the task stays with it. A replacement never starts from an outdated handoff.
+- _Agents_ · **Hand off now** works with Codex: the handoff no longer stalls after the agent writes its note.
+]]></description>
+            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.59.0/Pulsar-0.59.0.dmg" length="49438347" type="application/octet-stream" sparkle:edSignature="+UrqBFEOx6QyHd+WuHbUuQD2JnsaBQqvkPoWjp5dtfRg55/72fbxxZmhZvZx755vy30Czc8BEFLWMjng8lezBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.59.0/Pulsar107-106.delta" sparkle:deltaFrom="106" length="6139534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="te7oK/whMyIo4/wydPNy7hDPLg8dMh+c071GuR5JhP6rUOOkrPFjdS+E0Qf/F157Y9k2IYTQmLbYzxXuxZeFDg=="/>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.59.0/Pulsar107-105.delta" sparkle:deltaFrom="105" length="6439914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dMqHXF6voYCTsrohaAAKl0Vt3dNpnUzR1rv1DoImZJwcJe+Ygz54WmvigdPzoka9NaIAh5vgI9zCnke3yAP5BQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.58.0</title>
             <pubDate>Sat, 19 Dec 2026 20:48:53 -0600</pubDate>
             <link>https://github.com/asklialab/pulsar-releases/releases</link>
@@ -84,78 +134,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.57.1/Pulsar105-104.delta" sparkle:deltaFrom="104" length="5627614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="V4VwYtbvp3J1g8QTFNnGUnW4CLd7MTH8+syzdxtTy+E5M/yZE2EflawNx7/Gt/BlHU9LBeKilL1QSQzVV/BeBQ=="/>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.57.1/Pulsar105-103.delta" sparkle:deltaFrom="103" length="9329038" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2Uqk5pwXiHgSB5AR+DoKGmapoCfiR+ACfaDIKPiORmxbaYZdke1VALc7Ab8EnYuZ7bLr4TiMw/0UjjsGlxktAQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.57.0</title>
-            <pubDate>Sat, 19 Dec 2026 12:54:13 -0600</pubDate>
-            <link>https://github.com/asklialab/pulsar-releases/releases</link>
-            <sparkle:version>104</sparkle:version>
-            <sparkle:shortVersionString>0.57.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Lo más destacado
-
-- **Llama a ChatGPT.** Habla con ChatGPT y **pídele lo que harías tú en Pulsar**: abrir agentes, contestarles, navegar o enviar algo a tu equipo. Usa tu cuenta de ChatGPT.
-- **Permisos, una sola vez.** Abrir un agente en una carpeta **ya es confiar en ella**. Claude y Codex dejan de preguntártelo, y tus integraciones recuerdan tu permiso.
-
-## A tener en cuenta
-
-- _Llamadas_ · La voz actúa como tú: con acceso total puede cerrar paneles o enviar algo **sin pedirte confirmación**. Pagar y tu cuenta siguen en tus manos.
-
-## Nuevo
-
-- _Llamadas_ · Di **«oye, Chat»** para llamar sin tocar nada. Se enciende en Ajustes › Llamadas, y tu Mac reconoce la frase sin enviar audio.
-- _Llamadas_ · Los agentes que abre una llamada pueden **coordinar a otros**. Si cuelgas, terminan lo que les encargaste.
-
-## Mejoras
-
-- _Seguridad_ · Los botones que deciden por ti **responden al primer clic**, sin espera.
-- _Agentes_ · El relevo se pide **al llegar al límite de contexto**, una sola vez, y espera a lo que siga en marcha.
-- _Equipo_ · Al enviar desde la línea de comandos, **@usuario** es solo esa persona. Si un nombre vale para varios, Pulsar te dice cuáles.
-- _Navegador_ · macOS ya reconoce a Pulsar **como navegador** y puede abrir páginas .html desde el Finder.
-
-## Arreglos
-
-- _Agentes_ · Una pregunta de Codex ya no se queda abierta si **le escribes en su terminal**. Se cierra con cualquier mensaje tuyo.
-- _Equipo_ · Al cambiar de cuenta ya no pueden aparecer **envíos de la anterior**.
-- _Equipo_ · Si falla guardar un envío, Pulsar **solo borra lo que había creado**.
-- _Tus dispositivos_ · Tus dispositivos se recuperan de una **conexión atascada**, y puedes vincular desde los dos a la vez.
-
----
-
-## Highlights
-
-- **Call ChatGPT.** Talk to ChatGPT and **ask for anything you’d do in Pulsar**: open agents, answer them, browse or send something to your team. It uses your ChatGPT account.
-- **Permissions, just once.** Opening an agent in a folder **already means you trust it**. Claude and Codex stop asking, and your integrations remember your permission.
-
-## Good to know
-
-- _Calls_ · The voice acts as you: with full access it can close panes or send something **without asking you to confirm**. Payments and your account stay in your hands.
-
-## New
-
-- _Calls_ · Say **“hey, Chat”** to call hands-free. Turn it on in Settings › Calls. Your Mac recognizes the phrase without sending audio.
-- _Calls_ · Agents opened by a call can **coordinate others**. If you hang up, they finish what you asked for.
-
-## Improvements
-
-- _Security_ · Buttons that decide on your behalf **respond to the first click**, with no wait.
-- _Agents_ · A handoff is requested **when the context limit is reached**, only once, and waits for whatever is still running.
-- _Team_ · When sending from the command line, **@username** means only that person. If a name matches several, Pulsar lists them.
-- _Browser_ · macOS now recognizes Pulsar **as a browser**, and it can open .html pages from Finder.
-
-## Fixes
-
-- _Agents_ · A Codex question no longer stays open when you **type in its terminal**. Any message from you closes it.
-- _Team_ · Switching accounts can no longer show **shares from the previous one**.
-- _Team_ · If saving a share fails, Pulsar **only deletes what it had created**.
-- _Your devices_ · Your devices recover from a **stuck connection**, and you can pair from both at once.
-]]></description>
-            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.57.0/Pulsar-0.57.0.dmg" length="50127136" type="application/octet-stream" sparkle:edSignature="lN1r/ZAGHoQk//leb0pzt7XULm7Q5kyGL1Wow+lb6m4EmmNqonJg+Nf9PvIfKobZOPHd+xx3A/495XoYDPAJDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.57.0/Pulsar104-103.delta" sparkle:deltaFrom="103" length="9100838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ezXir/zkpVNHIFttssM4KYHbSRrX6ZMaXZdEM6KF6qzWnYa/9ZRz8p+Jc5+Emf+pHjdEkR3bcZ/2lkxEGydcDA=="/>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.57.0/Pulsar104-102.delta" sparkle:deltaFrom="102" length="10250430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iw4xONX3CPaGdzvbhS3vfywEbQLmrkY8S+V0cQuH7PH5rdldp/UvEjNi+499rvc9n10jyEH9dYEzNxW8l1ezDQ=="/>
             </sparkle:deltas>
         </item>
         <item>
