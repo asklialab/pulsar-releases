@@ -3,6 +3,64 @@
     <channel>
         <title>Pulsar</title>
         <item>
+            <title>0.61.0</title>
+            <pubDate>Mon, 21 Dec 2026 10:35:40 -0600</pubDate>
+            <link>https://github.com/asklialab/pulsar-releases/releases</link>
+            <sparkle:version>109</sparkle:version>
+            <sparkle:shortVersionString>0.61.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Lo más destacado
+
+- **Vuelve a una sesión con pocas pistas.** Pulsa **⌘Y** y escribe las palabras que recuerdes en cualquier orden. Puedes omitir los acentos o poner una frase entre comillas para buscarla tal cual. Al afinar la búsqueda, la sesión que elegiste sigue seleccionada si aún coincide.
+- **Salta a la línea que quieres revisar.** En Cambios, pulsa **⌘F** dentro de un archivo para buscar en las líneas cargadas. Avanza con **Retorno** y vuelve con **⇧Retorno**. Al pasar de una columna a dos, conservas la línea que estabas leyendo.
+
+## Nuevo
+
+- _Paneles_ · Con la lista de Cambios en un panel estrecho, **⌘F** filtra por la ruta actual o la anterior si el archivo cambió de nombre. Usa las flechas para elegir un archivo y **Retorno** para cargar sus cambios.
+- _Avisos y sonidos_ · En **Ajustes › Avisos y sonidos** puedes pedirle a VoiceOver que anuncie cuándo el agente del panel activo empieza, necesita tu respuesta, termina o encuentra un error. Los avisos omiten el contenido de la sesión.
+
+## Mejoras
+
+- _Navegador_ · Cada pestaña recuerda el texto de **⌘F** y si activaste **Aa** para distinguir mayúsculas de minúsculas mientras sigas en la misma página.
+- _Paneles_ · En la Mesa, **⌘J** permite combinar el nombre de un agente con el de uno de sus archivos. La Mesa y la navegación entre turnos respetan **Reducir movimiento**.
+- _Ajustes_ · Busca una opción en Ajustes, elígela con las flechas y pulsa **Retorno** para abrirla, incluso si está dentro de Pulsar Voice.
+- _Rendimiento_ · La búsqueda en terminales largas recorre el historial por partes y agrupa las actualizaciones mientras el agente escribe. Al filtrar muchos archivos, Pulsar reutiliza la lista de carpetas entre pulsaciones.
+
+## Arreglos
+
+- _Agentes_ · La barra de límites indica cuándo se obtuvo la última lectura y cuándo se renueva el límite, incluso si la consulta más reciente falló.
+
+---
+
+## Highlights
+
+- **Find a session with just a few clues.** Press **⌘Y** and type the words you remember in any order. You can leave out accents or put a phrase in quotes to find those words together. As you narrow the search, the session you picked stays selected if it still matches.
+- **Jump to the line you want to review.** In Changes, press **⌘F** inside a file to search the lines that have loaded. Press **Return** to go forward or **⇧Return** to go back. Switch between one and two columns without losing the line you were reading.
+
+## New
+
+- _Panes_ · In a narrow Changes pane, press **⌘F** to filter files by their current path or their previous one after a rename. Use the arrow keys to pick a file and press **Return** to load its changes.
+- _Alerts & sounds_ · In **Settings › Alerts & sounds**, you can have VoiceOver announce when the agent in the focused pane starts, needs your input, finishes, or encounters an error. Announcements leave out session content.
+
+## Improvements
+
+- _Browser_ · Each tab remembers your **⌘F** search and whether you turned on **Aa** to match case while you stay on the same page.
+- _Panes_ · In the Table, **⌘J** lets you combine an agent’s name with one of its file names. The Table and turn navigation respect **Reduce Motion**.
+- _Settings_ · Search Settings, use the arrow keys to choose a result, and press **Return** to open it, even if it’s inside Pulsar Voice.
+- _Performance_ · Search scans long terminal histories in batches and groups updates while an agent is writing. When you filter a large set of files, Pulsar reuses the folder list between keystrokes.
+
+## Fixes
+
+- _Agents_ · The limits bar shows when the last reading was taken and when the limit resets, even if the latest check failed.
+]]></description>
+            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.61.0/Pulsar-0.61.0.dmg" length="49508643" type="application/octet-stream" sparkle:edSignature="OPfqlohvDWPLOx9x3iwjK9T6lBev5zenMqkKj+UR1//+FDpvWWNQ57AzxtQyX6OxTKa/qM3+R719PxwboL5xDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.61.0/Pulsar109-108.delta" sparkle:deltaFrom="108" length="6865382" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="75O0ez5vN8/L1YKvFACg1/dFrox6xggy1t9Wxk1laJ4FssLZmtKzLnKNmrsAfznq/ZB3Z/BsI7+b7WBI6NlEAw=="/>
+                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.61.0/Pulsar109-107.delta" sparkle:deltaFrom="107" length="7089770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TF4wtozgk+1kujqFi99puZFw3d4NMZk8da4BnJU/RL8AMmgMMchJuw2rkl7jZvRcDRkX1Pm73pl3E2ZYT/E3CA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.60.0</title>
             <pubDate>Mon, 21 Dec 2026 02:29:34 -0600</pubDate>
             <link>https://github.com/asklialab/pulsar-releases/releases</link>
@@ -102,50 +160,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.59.0/Pulsar107-106.delta" sparkle:deltaFrom="106" length="6139534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="te7oK/whMyIo4/wydPNy7hDPLg8dMh+c071GuR5JhP6rUOOkrPFjdS+E0Qf/F157Y9k2IYTQmLbYzxXuxZeFDg=="/>
                 <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.59.0/Pulsar107-105.delta" sparkle:deltaFrom="105" length="6439914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dMqHXF6voYCTsrohaAAKl0Vt3dNpnUzR1rv1DoImZJwcJe+Ygz54WmvigdPzoka9NaIAh5vgI9zCnke3yAP5BQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.58.0</title>
-            <pubDate>Sat, 19 Dec 2026 20:48:53 -0600</pubDate>
-            <link>https://github.com/asklialab/pulsar-releases/releases</link>
-            <sparkle:version>106</sparkle:version>
-            <sparkle:shortVersionString>0.58.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Lo más destacado
-
-- **Sigue trabajando mientras se descarga la actualización.** A partir de esta versión, si hay trabajo en curso y eliges instalar una actualización, puedes seleccionar **Preparar para cuando salga**. Pulsar descarga la nueva versión y espera a que cierres la app. Si empieza una tarea antes del reinicio, Pulsar vuelve a comprobar la actividad y puede aplazarlo.
-- **Pídele a ChatGPT que te muestre un panel.** Durante una llamada, pídele a ChatGPT que te lleve a un espacio, muestre un agente o abra un archivo de la tarea. Si cambias de panel mientras se abre el contenido, puedes usar **Ir al destino** en la tarjeta de la llamada cuando te convenga.
-
-## A tener en cuenta
-
-- _Actualizaciones_ · **Guarda tu trabajo antes de salir.** Cerrar Pulsar termina los procesos locales. Una actualización preparada puede instalarse incluso si la app se cierra inesperadamente. Si cancelaste un reinicio, Pulsar podría volver a abrirse al salir.
-
-## Mejoras
-
-- _Actualizaciones_ · Por defecto, Pulsar busca actualizaciones cada cuatro horas y te avisa cuando hay una disponible. Se conservan tus preferencias de búsqueda y descarga automáticas.
-- _Ajustes_ · Si tienes activada la confirmación al salir, el aviso indica qué trabajo se interrumpiría, incluidos los agentes que esperan una respuesta, las órdenes en terminales y las llamadas.
-
----
-
-## Highlights
-
-- **Keep working while the update downloads.** Starting with this version, if you choose to install an update while work is in progress, you can select **Prepare for When I Quit**. Pulsar downloads the new version and waits for you to quit. If a task starts before the restart, Pulsar checks again and can postpone it.
-- **Ask ChatGPT to show you a pane.** During a call, ask ChatGPT to take you to a workspace, show an agent, or open a file from the task. If you switch panes while the content opens, use **Go to destination** on the call card when you’re ready.
-
-## Good to know
-
-- _Updates_ · **Save your work before quitting.** Quitting Pulsar ends local processes. A prepared update can install even if the app quits unexpectedly. If you canceled a restart, Pulsar may reopen when you quit.
-
-## Improvements
-
-- _Updates_ · By default, Pulsar checks for updates every four hours and lets you know when one is available. Pulsar keeps your existing choices for automatic checks and downloads.
-- _Settings_ · When quit confirmation is enabled, the alert explains what would be interrupted, including agents waiting for a reply, terminal commands, and calls.
-]]></description>
-            <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.58.0/Pulsar-0.58.0.dmg" length="49190340" type="application/octet-stream" sparkle:edSignature="o4Gz3mPeqi79qBifUd3INjmLZYWQuoHltdF3AXOJF6/d0qpZejhyjJJ1RNH3tAaaTMcXl/Ap7bsUdA7aMidCCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.58.0/Pulsar106-105.delta" sparkle:deltaFrom="105" length="5060890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5QfLCSeBi+493CProT+Sg6VE+XNTe3PAUDEVxPF1IbQPbPOipl16bsj053UgeOyK40DO9fLWXvzRJppdFEWfAg=="/>
-                <enclosure url="https://github.com/asklialab/pulsar-releases/releases/download/v0.58.0/Pulsar106-104.delta" sparkle:deltaFrom="104" length="6053366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Xemd5ZZBC5jtbz4iTq45qEUMsu95B9xy2AKXaxyMW2iLGtRX0AQXCrUSnpYrDPJ/mUERBlNSqiZzTjMmPDVWAw=="/>
             </sparkle:deltas>
         </item>
         <item>
